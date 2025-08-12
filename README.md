@@ -18,10 +18,10 @@ Aqui, foi usado um modelo para prever risco de crédito, inspirado no dataset St
 - Estrutura dos Arquivos
 
 
-   Código+LIME.ipynb    # Notebook com todo o código e gráficos 
-   requirements.txt     # Lista de bibliotecas necessárias
-   lime_explanation_instance2.png      #Imagem do gráfico gerado em uma das tentativas
-   lime_explanation_instance1.png      #Imagem do gráfico gerado em uma das tentativas
+   Código+LIME.ipynb    
+   requirements.txt     
+   lime_explanation_instance2.png      
+   lime_explanation_instance1.png      
 
 
 ----
